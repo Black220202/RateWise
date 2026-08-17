@@ -1,0 +1,25 @@
+{
+  "name": "rate-wise",
+  "version": "1.0.0",
+  "description": "Freelance Rate Calculator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "freelance",
+    "calculator",
+    "rate"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  },
+  "devDependencies": {
+    "vite": "^8.2.1"
+  }
+}
