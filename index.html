@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RateWise — Freelance Rate Calculator</title>
+  <meta name="description" content="Find out what your time is worth. The free freelance rate calculator that turns your income goals into a confident hourly, daily, and project rate." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Rate<span>Wise</span></a>
+      <nav class="nav-links">
+        <a href="#calculator">Calculator</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#calculator" class="btn btn-small">Try it free</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Trusted by 12,000+ freelancers</p>
+        <h1>Find out what your time is <span>really worth</span>.</h1>
+        <p class="subtitle">
+          Stop guessing your rates. RateWise turns your income goals, working hours,
+          and costs into a confident hourly, daily, and project rate — in under 60 seconds.
+        </p>
+        <div class="hero-actions">
+          <a href="#calculator" class="btn">Calculate my rate</a>
+          <a href="#how" class="btn btn-ghost">How it works</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>60s</strong><span>to your rate</span></li>
+          <li><strong>3 rates</strong><span>hourly · daily · project</span></li>
+          <li><strong>0</strong><span>account needed</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="container">
+        <h2>How it works</h2>
+        <div class="steps">
+          <div class="step"><span>1</span><p>Tell us your target annual income.</p></div>
+          <div class="step"><span>2</span><p>Add billable days, hours, and overhead.</p></div>
+          <div class="step"><span>3</span><p>Get your rates — and what the market says.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator" id="calculator">
+      <div class="container calc-wrap">
+        <div class="calc-inputs">
+          <h2>Rate calculator</h2>
+
+          <label class="field">
+            <span>Target annual income <output id="incomeOut">$72,000</output></span>
+            <input type="range" id="income" min="20000" max="250000" step="1000" value="72000" />
+          </label>
+
+          <label class="field">
+            <span>Billable days per year <output id="daysOut">220</output></span>
+            <input type="range" id="days" min="100" max="300" step="5" value="220" />
+          </label>
+
+          <label class="field">
+            <span>Billable hours per day <output id="hoursOut">6</output></span>
+            <input type="range" id="hours" min="2" max="12" step="0.5" value="6" />
+          </label>
+
+          <label class="field">
+            <span>Overhead & taxes (% of income) <output id="overheadOut">30%</output></span>
+            <input type="range" id="overhead" min="0" max="60" step="5" value="30" />
+          </label>
+
+          <label class="field">
+            <span>Paid vacation & sick days <output id="vacationOut">20</output></span>
+            <input type="range" id="vacation" min="0" max="60" step="5" value="20" />
+          </label>
+        </div>
+
+        <div class="calc-results">
+          <p class="results-label">Your recommended rates</p>
+          <div class="result-card">
+            <span class="result-label">Hourly</span>
+            <span class="result-value" id="rateHourly">$0</span>
+          </div>
+          <div class="result-card">
+            <span class="result-label">Daily</span>
+            <span class="result-value" id="rateDaily">$0</span>
+          </div>
+          <div class="result-card">
+            <span class="result-label">Per project (avg. 20h)</span>
+            <span class="result-value" id="rateProject">$0</span>
+          </div>
+          <p class="results-note">
+            Rates are gross, pre-tax estimates. Adjust overhead to match your real costs.
+          </p>
+          <button class="btn btn-block" id="copyBtn">Copy rates</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <h2>Simple pricing</h2>
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <p class="plan-price">$0<span>/forever</span></p>
+            <ul>
+              <li>Rate calculator</li>
+              <li>Hourly, daily & project rates</li>
+              <li>Unlimited calculations</li>
+            </ul>
+          </div>
+          <div class="plan plan-featured">
+            <h3>Pro</h3>
+            <p class="plan-price">$9<span>/month</span></p>
+            <ul>
+              <li>Everything in Free</li>
+              <li>Market-rate comparison (12 countries)</li>
+              <li>Client-ready rate proposals (PDF)</li>
+              <li>Save & track rate history</li>
+            </ul>
+            <a href="#calculator" class="btn">Coming soon</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <h2>FAQ</h2>
+        <details open>
+          <summary>Is this tool really free?</summary>
+          <p>Yes. The calculator is free, forever. A Pro tier with market data and PDF proposals is in the works.</p>
+        </details>
+        <details>
+          <summary>What if I charge per project instead of per hour?</summary>
+          <p>Use the "Per project" result as a starting point. It's based on an average 20-hour engagement.</p>
+        </details>
+        <details>
+          <summary>Should I include taxes in my rate?</summary>
+          <p>Yes — set the overhead slider to your tax + expense percentage so the rate covers them.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>RateWise — know your worth, charge it.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
