@@ -159,6 +159,11 @@
     </div>
   </footer>
 
+  <script type="module">
+    // Initialize Vercel Web Analytics
+    import { inject } from './node_modules/@vercel/analytics/dist/index.mjs';
+    inject();
+  </script>
   <script src="app.js"></script>
 </body>
 </html>
